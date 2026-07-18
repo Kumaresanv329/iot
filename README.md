@@ -155,9 +155,3 @@ kumaresanv329@gmail.com
 If you like this project,
 
 ⭐ Please Star this repository.
-
----
-
-# 📄 License
-
-MIT License
